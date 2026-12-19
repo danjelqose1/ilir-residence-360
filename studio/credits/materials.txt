@@ -1,0 +1,46 @@
+ILIR RESIDENCE | MATERIAL AND SCENERY CREDITS
+
+Material maps and illustrative coastal backdrop adapted from danjelqose1/residence-202. Original credits follow.
+
+BLENDERKIT MATERIAL SOURCES
+
+Downloaded through the installed BlenderKit add-on. Licences are listed per asset below.
+Artist materials are adapted in this apartment; cached downloads remain unchanged.
+
+Light Oak Veneer — Aness Si abdelhadi
+BlenderKit asset: cc1bc975-72f9-4d66-bea0-339450ccb838
+Licence: BlenderKit royalty_free
+Physical texture repeat: 2.0 m
+
+Beige Natural Travertine — Vicky Nguyen
+BlenderKit asset: 76d63704-8f10-4a9d-81fa-ae18ab74aa01
+Licence: BlenderKit royalty_free
+Physical texture repeat: 1.0 m
+
+Poly Wool Herringbone — Poly Haven / colormass / Rico Cilliers
+BlenderKit asset: 33ad0eeb-1f7e-4d8f-b390-26b55faf09ca
+Licence: CC0
+Physical texture repeat: 0.28 m
+
+Plain Grey Flat — FibreGuard
+BlenderKit asset: 30d6c3ea-ee8a-4c52-9ec2-d206e8735c99
+Licence: BlenderKit royalty_free
+Physical texture repeat: 0.282307 m
+
+REALISTIC MATERIALS
+
+Oak Veneer 02
+https://polyhaven.com/a/oak_veneer_02
+License: CC0
+
+Terlenka
+https://polyhaven.com/a/terlenka
+License: CC0
+
+Travertine 003
+https://ambientcg.com/a/Travertine003
+License: CC0
+
+White Plaster 02
+https://polyhaven.com/a/white_plaster_02
+License: CC0
